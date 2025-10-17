@@ -145,6 +145,103 @@ main{
     display: none;
 }
 
+.sidebar{
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+}
+
+.sidebarheader h3{
+    color: #b3b3b3;
+    font-size: 1.3rem;
+    font-weight: 800; 
+    padding: 5%;
+}
+
+.sidebarheader h2{
+    display: flex;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700; 
+    gap: 15px;
+    padding: 5%;
+    cursor: pointer;
+}
+
+
+.item1{
+    display: flex;
+    background-color: #1f1f1f;
+    font-size: 1rem;
+    font-weight: 600; 
+    border-radius: 6px;
+    padding: 5px;
+    cursor: pointer;
+    height: 40px;
+    align-items: center;
+    gap: 5px;
+}
+
+.item1 img{
+    width: 22px;
+    filter: invert(1);
+}
+
+.item2{
+    display: flex;
+    background-color: #1f1f1f;
+    font-size: 1rem;
+    font-weight: 600; 
+    border-radius: 6px;
+    padding: 5px;
+    cursor: pointer;
+    height: 40px;
+    align-items: center;
+    gap: 5px;
+}
+
+.item2 img{
+    width: 22px;
+    filter: invert(1);
+}
+
+.item3{
+    display: flex;
+    background-color: #1f1f1f;
+    font-size: 1rem;
+    font-weight: 600; 
+    border-radius: 6px;
+    padding: 5px;
+    cursor: pointer;
+    height: 40px;
+    align-items: center;
+    gap: 5px;
+}
+
+.item3 img{
+    width: 22px;
+    filter: invert(1);
+}
+
+.item4{
+    display: flex;
+    background-color: #1f1f1f;
+    font-size: 1rem;
+    font-weight: 600; 
+    border-radius: 6px;
+    padding: 5px;
+    cursor: pointer;
+    height: 40px;
+    align-items: center;
+    gap: 5px;
+}
+
+.item4 img{
+    width: 22px;
+    filter: invert(1);
+}
+
 @media(min-width:770px){
     .songs-header{
     display: flex;
@@ -192,4 +289,10 @@ main{
     font-weight: 400;
     font-size: 1rem;
     }
+
+    .sidebar{
+        display: flex;
+    }
+
+    
 }
